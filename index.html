@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emilio Maidana — Full-stack & AI/Data · Founder @ MenteSalud</title>
+  <meta name="description" content="Diseño y shippeo sistemas completos de punta a punta: backend, web, mobile y AI/data. Founder & lead developer de MenteSalud. Buenos Aires, Argentina." />
+  <meta name="author" content="Emilio Maidana" />
+  <meta property="og:title" content="Emilio Maidana — Full-stack & AI/Data" />
+  <meta property="og:description" content="Sistemas reales shippeados de punta a punta: Spring Boot, Angular, React Native, FastAPI, pgvector, scikit-learn. Founder @ MenteSalud." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%23F5F6F7'/%3E%3Ctext x='50' y='66' font-size='44' font-family='monospace' font-weight='700' fill='%230F6E6A' text-anchor='middle'%3E~/em%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=2" />
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#" aria-label="Inicio">~/emilio-maidana</a>
+      <nav class="nav-right" aria-label="Enlaces">
+        <button class="lang-toggle" id="langToggle" aria-label="Cambiar idioma / Switch language">
+          <span data-lang-label>EN</span>
+        </button>
+        <a class="nav-link" href="https://github.com/EmilioMaidana" target="_blank" rel="noopener">GitHub</a>
+        <a class="nav-link" href="https://www.linkedin.com/in/emilio-maidana-a01781241" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="nav-link nav-cv" id="navCv" href="assets/cv/cv_developer_es.pdf" download>CV ↓</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero container">
+      <p class="hero-kicker" data-i18n="hero.kicker">// portfolio · buenos aires, argentina</p>
+      <h1 class="hero-name">EMILIO<br />MAIDANA</h1>
+      <p class="hero-claim" data-i18n="hero.claim">
+        Diseño y shippeo sistemas completos de punta a punta:
+        <strong>backend, web, mobile y AI/data</strong>.
+      </p>
+      <p class="hero-founder">
+        <span class="founder-tag" data-i18n="hero.founderTag">founder & lead developer</span>
+        <span data-i18n="hero.founderRest">de MenteSalud — SaaS de salud mental para Argentina y Latinoamérica</span>
+      </p>
+
+      <div class="search-box">
+        <label for="searchInput" class="visually-hidden" data-i18n="search.label">Buscar proyectos por skill o keyword</label>
+        <span class="search-prompt" aria-hidden="true">$</span>
+        <input type="search" id="searchInput" autocomplete="off" spellcheck="false"
+               data-i18n-placeholder="search.placeholder"
+               placeholder="buscar por skill, stack o dominio — ej: react native, clustering, pagos" />
+      </div>
+      <p class="search-hint" id="searchHint" role="status" aria-live="polite"></p>
+    </section>
+
+    <!-- ============ DEPLOY LOG ============ -->
+    <section class="section container" id="log">
+      <h2 class="section-title" data-i18n="sections.log">deploy-log</h2>
+      <ol class="log" id="logList"></ol>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section container" id="about">
+      <h2 class="section-title" data-i18n="sections.about">about</h2>
+      <div class="about-grid" id="aboutGrid"></div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section class="section container" id="contact">
+      <h2 class="section-title" data-i18n="sections.contact">contacto</h2>
+      <div id="contactBlock"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Emilio Maidana</span>
+      <span class="footer-note" data-i18n="footer.note">hecho a mano — sin frameworks, sin backend</span>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/search-index.js"></script>
+  <script src="js/search.js"></script>
+</body>
+</html>
